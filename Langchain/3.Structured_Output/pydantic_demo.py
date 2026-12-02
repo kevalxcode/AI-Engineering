@@ -1,4 +1,4 @@
-from pydantic import BaseModel, EmailStr, Field
+from pydantic import BaseModel, EmailStr, Field  # pyright: ignore[reportMissingImports]
 from typing import Optional
 
 class Student(BaseModel):
