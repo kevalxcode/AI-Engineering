@@ -1,0 +1,1 @@
+Run python yama_v5_assembly.py with lxml, cairosvg, Pillow and ffmpeg installed. Creates 6-second silent proof: 4 seconds three-quarter, 2 seconds profile, hard view cut. Character face art preserved; torso-anchored neck and rear hair assembly rebuilt. No raster assets in SVG. Existing body is near-frontal, not a full-body side view. Not a production gait test.

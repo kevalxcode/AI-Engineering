@@ -1,0 +1,15 @@
+{
+  "status": "proposed-not-approved",
+  "id": "krishna",
+  "family": "youthfulAdultMale",
+  "bodyArchetype": "leanAthleticAdult",
+  "viewsRequired": ["threeQuarter", "profile"],
+  "designIntent": "graceful youthful face, coherent gaze, original artwork",
+  "materials": {"skin": {"base": null, "mid": null, "shadow": null, "highlight": null}, "hair": {"base": null, "highlight": null}, "cloth": {"primary": null, "border": null}},
+  "face": {"shape": "new-variant-required", "eyes": "aligned-perspective-eyelids", "facialHair": "none"},
+  "costume": {"headpiece": "research-required", "garment": "research-required"},
+  "props": [],
+  "anchorsByView": {},
+  "evidence": [],
+  "approval": {"portrait": "pending", "body": "pending", "motion": "pending", "production": "pending"}
+}

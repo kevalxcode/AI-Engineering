@@ -1,0 +1,12 @@
+# Mandatory instructions for Claude Code / Codex / Gemini
+Read README.md, workflow/CHARACTER_PRODUCTION.md and review/VERIFICATION.txt, then inspect the actual approved PNGs at full size and the SVG/Python source. Read rejected Krishna/Arjuna PNG separately. Preserve both approved Yama views. Do not use the rejected geometry or copy third-party artwork. Do not claim the research reveals another channel's source code.
+
+**Task:** establish an original reusable cinematic articulated SVG / React TypeScript / Remotion character library based on the approved Yama V4 face quality and V5 head/neck integration. Reuse compatible parts (with per-view anchors, semantic materials, and layer ordering). Use independent new shapes when age, morphology, pose, or identity differs. No image generation or raster tracing for final assets. Do not use paid APIs, credits, or purchased/refunded package code. No production repo modifications without owner's explicit approval.
+
+**Roles:** Claude inspects source, defines tasks and reviews code and real renders; Codex implements visual geometry and rig components; Gemini can research source-supported iconography and reference patterns, using existing limits. Any worker gets full task context and acceptance criteria. A second agent can review, but owner approval is binding. Do not infer approval from technical success.
+
+**For each new character**: research brief -> existing kit audit -> design spec with citations -> independently drawn neutral portraits (three-quarter + profile, front only if required) -> visual review & correction -> owner gate A -> body/props/pose neutral sheet -> owner gate B -> motion tests -> owner gate C -> cinematic scene -> regression tests. Do not create MP4 to conceal failed art. Report unknowns and differences. Never promise pixel parity or runtime checks you did not perform.
+
+**Immediate next task if owner asks for Krishna/Arjuna:** do not use the rejected V2 eyes or face contours; create separate graceful youthful and athletic warrior face variations, aligned perspective landmarks, natural cheeks and jaw, and gaze toward the other character. Inspect neutral render at close-up. Stop for approval before body/Gandiva/animation. Do not recolor a moustached Yama and call it Krishna.
+
+**First response to owner:** report baseline files inspected, hashes reproduced, existing host repo and dependency constraints, approved vs pending status, smallest next deliverable and files to be changed. Keep decisions and evidence in a character record. Read workflow for gates.

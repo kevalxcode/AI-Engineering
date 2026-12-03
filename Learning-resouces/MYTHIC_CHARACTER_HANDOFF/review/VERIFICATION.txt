@@ -1,0 +1,12 @@
+quarter: byte-identical SVG at t=3.6s; 381 paths; no image elements
+profile: byte-identical SVG at t=3.6s; 374 paths; no image elements
+Baseline checksums OK
+Paths: 99 images: 0
+yama_three_quarter_v4.svg byte-identical
+yama_profile_v4.svg byte-identical
+yama_vector_faces_v4.svg byte-identical
+quarter V5 byte-identical; no image elements
+profile V5 byte-identical; no image elements
+
+React export: TypeScript transpileModule syntax check passed. No runtime or full type check.
+Visual evidence: approved portrait sheet and both scene renders opened; feet direction remains unresolved. Rejected Krishna/Arjuna image opened; not a template.
