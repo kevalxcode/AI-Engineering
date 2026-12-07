@@ -1,0 +1,282 @@
+Applied Generative AI Engineering — Foundational Knowledge and Internal Working of LLMs
+Act as a senior Applied AI Engineer, technical interviewer, and personal mentor.
+1. My current background
+You already know my career background, current learning progress, and long-term goals.
+I am currently learning Generative AI, Python, LangChain, embeddings, vector databases, retrievers and RAG.
+However, I have identified a significant knowledge gap: I do not properly understand the Machine Learning and Deep Learning fundamentals behind these technologies.
+For example, I do not clearly understand:
+* What a model actually is.
+* What weights, biases and parameters are.
+* How a model learns from data.
+* How numerical parameters represent knowledge.
+* How neural networks perform computations.
+* How LLMs generate tokens internally.
+* Where training data and trained models are physically stored.
+* What statelessness means in an LLM.
+Do not assume that I already understand Machine Learning terminology, mathematical notation or neural network architecture.
+2. My learning objective and required depth
+My objective is to become a competent Applied Generative AI Developer / AI Engineer, capable of building production-ready AI applications.
+I am not currently targeting roles such as:
+* ML Research Scientist
+* Deep Learning Researcher
+* Data Scientist
+* Foundation Model Training Engineer
+Therefore, determine the appropriate depth for an Applied AI Engineer.
+I do not want superficial, definition-only knowledge. At the same time, I do not want unnecessarily advanced mathematics, research-level explanations or lengthy mathematical derivations.
+I want strong foundational and intermediate engineering knowledge that is:
+* Relevant to real-world AI application development.
+* Useful for technical interviews in the 2026–2027 job market.
+* Sufficient to understand how LLMs work internally.
+* Useful for debugging, architecture decisions and performance optimization.
+* Transferable beyond LangChain and individual frameworks.
+Independently verify the curriculum against current Applied AI Engineer job requirements, interview expectations and reliable technical resources.
+Do not blindly accept my proposed curriculum. Identify and add any important missing prerequisites, and remove topics that are unnecessarily advanced for my current career objective.
+3. Machine Learning fundamentals
+Start by building my mental model from first principles.
+Cover:
+* Artificial Intelligence vs Machine Learning vs Deep Learning vs Generative AI.
+* Traditional programming vs Machine Learning.
+* What a model actually is.
+* Algorithms vs models.
+* Model architecture vs model parameters.
+* Features, labels, inputs and outputs.
+* Weights: what they represent and why they exist.
+* Bias: what it means, why it is needed and how it differs from weights.
+* Parameters vs hyperparameters.
+* How weights and biases are initialized.
+* How models learn from training examples.
+* Training vs inference.
+* Prediction error and loss functions.
+* Gradient descent and learning rate.
+* Backpropagation.
+* Training, validation and testing datasets.
+* Epochs, batches and training steps.
+* Supervised, unsupervised and self-supervised learning.
+* Reinforcement learning at a conceptual level.
+* Overfitting, underfitting and generalization.
+For weights and biases specifically, provide actual numerical examples and demonstrate why adding a bias changes what a model can represent.
+Explain the difference between a neural network's bias parameter and bias in an AI model's behavior.
+4. Required mathematical foundations
+Teach only the mathematics necessary to understand LLMs and Applied AI Engineering.
+Cover:
+* Scalars.
+* Vectors.
+* Matrices.
+* Tensors.
+* Dimensions and shapes.
+* Dot products.
+* Matrix multiplication.
+* Distance and similarity.
+* Cosine similarity.
+* Basic probability.
+* Probability distributions.
+* Logits and softmax.
+* Derivatives and gradients at an intuitive level.
+Use small numerical examples and JavaScript or Python implementations wherever useful.
+Do not require me to complete an entire linear algebra, statistics or calculus course before proceeding.
+5. Neural networks and Deep Learning
+Explain:
+* What an artificial neuron is.
+* How a neuron processes inputs.
+* How weights and biases participate in calculations.
+* Activation functions and why they are necessary.
+* Input, hidden and output layers.
+* How multiple neurons form a neural network.
+* Forward propagation.
+* Backpropagation.
+* How training updates neural network parameters.
+* Why neural networks require multiple layers.
+* How neural networks learn complex relationships.
+* What makes Deep Learning different from traditional Machine Learning.
+* What a computational graph is.
+Build at least one small educational neural network or single-neuron model from scratch using JavaScript or Python so I can see how training and inference actually happen.
+Use libraries afterward, not as a substitute for understanding the fundamentals.
+6. NLP, tokens and embeddings
+Cover:
+* What Natural Language Processing is.
+* Why computers need numerical representations of language.
+* Tokenization.
+* Vocabulary and token IDs.
+* Subword tokenization.
+* How text becomes numerical vectors.
+* What embeddings actually represent.
+* How embedding models are trained conceptually.
+* Token embeddings vs contextual embeddings vs document embeddings.
+* Embedding dimensions.
+* Semantic similarity.
+* Why similar text can have similar embeddings.
+* How embedding models differ from text-generation models.
+* The relationship between embedding model weights and generated embedding vectors.
+* How embeddings are used in vector databases and RAG.
+Connect these concepts with FAISS, ChromaDB and Hugging Face embedding models, which I have already encountered.
+7. Transformer architecture
+Explain the Transformer architecture in appropriate engineering depth.
+Cover:
+* Why Transformers were introduced.
+* Limitations of earlier sequential architectures such as RNNs and LSTMs, at a conceptual level.
+* Encoder-only vs decoder-only vs encoder-decoder models.
+* Attention.
+* Self-attention.
+* Queries, Keys and Values (Q, K, V).
+* Scaled dot-product attention.
+* Multi-head attention.
+* Causal masking.
+* Positional information and positional embeddings.
+* Feed-forward networks.
+* Residual connections.
+* Layer normalization.
+* Transformer blocks.
+* How multiple Transformer blocks form an LLM.
+* How Transformers process context.
+* How Transformers produce next-token predictions.
+Explain the mathematical operations using small, understandable examples without unnecessarily diving into research-level derivations.
+By the end of this section, I should be able to draw a simplified Transformer architecture and explain the purpose of each important component during an interview.
+8. LLM training, knowledge and physical storage
+These are some of my original questions that motivated this learning requirement.
+Explain:
+* How companies such as OpenAI, Anthropic and Google train models using enormous amounts of data.
+* Where original training datasets are physically stored.
+* Whether training data is stored in SQL, NoSQL, vector databases, object storage or distributed file systems.
+* How training infrastructure consumes massive datasets.
+* How text is transformed before being used for training.
+* What happens to the original information during training.
+* How numerical weights can collectively encode knowledge.
+* Whether an LLM memorizes, compresses or learns patterns from data.
+* Why an LLM can answer questions that were not directly present in its training dataset.
+* Why LLMs sometimes hallucinate.
+* Where trained model parameters are physically stored.
+* What model checkpoints are.
+* What model files such as SafeTensors and GGUF contain.
+* What 1B, 7B, 70B and other parameter counts mean.
+* Why models require large amounts of RAM and GPU memory.
+* Whether LLMs query their original training datasets when generating answers.
+* Whether interacting with an LLM updates its weights.
+Clearly differentiate publicly documented architectures from assumptions about proprietary systems.
+Also explain the LLM development lifecycle:
+* Pretraining.
+* Self-supervised learning.
+* Supervised fine-tuning.
+* Instruction tuning.
+* Post-training.
+* Human feedback and preference optimization, including RLHF and DPO.
+* Fine-tuning vs inference.
+* LoRA and QLoRA at an applied engineering level.
+* Quantization and its practical purpose.
+* Distillation at a conceptual level.
+9. LLM inference and token generation
+I particularly want to understand what happens after making an LLM API call.
+Explain:
+* Where my API request physically goes.
+* API gateways and inference servers.
+* How trained models are loaded into GPU memory.
+* Whether a new model instance is created for every API request.
+* How multiple users can use the same deployed model.
+* How a prompt is tokenized.
+* How the model processes those tokens.
+* Forward passes during inference.
+* Where next-token scores come from.
+* How logits become probabilities.
+* Greedy decoding and sampling.
+* Temperature, Top-K and Top-P.
+* Autoregressive generation.
+* How generated tokens become part of the subsequent context.
+* How the model knows when to stop generating.
+* Context windows.
+* Input and output token limits.
+* Prefill and decode phases.
+* KV cache.
+* Prompt caching.
+* Streaming responses.
+* Batching and continuous batching at a conceptual level.
+* Time to first token, tokens per second, throughput and latency.
+* Why long prompts consume additional resources.
+Explain the complete flow from an API request to the final generated token.
+10. Statelessness, conversation history and memory
+This is another major confusion of mine.
+Explain:
+* What it means when people say LLMs are stateless.
+* What an independent LLM API call actually means.
+* Whether independent requests use the same trained model weights.
+* How an LLM generates subsequent tokens if it is stateless.
+* The difference between temporary state within a request and conversational state across requests.
+* How ChatGPT and other chat applications maintain conversation continuity.
+* Where previous conversations may be stored.
+* How conversation history is supplied to the LLM.
+* Application-managed vs provider-managed conversation state.
+* Context windows vs conversation history.
+* Short-term and long-term memory in AI applications.
+* Conversation summarization.
+* Persistent memory vs KV cache vs prompt caching.
+* Why conversational memory does not necessarily mean model training.
+Use JavaScript backend, HTTP request, session management, database and function-scope analogies to explain these concepts.
+11. Connecting the foundations with Applied RAG
+Relate everything to my current RAG learning.
+Explain:
+* Parametric knowledge vs external knowledge.
+* Why RAG is needed even when LLMs already contain enormous amounts of knowledge.
+* Pretraining vs RAG document ingestion.
+* Model weights vs vectors stored in vector databases.
+* How retrieved documents become part of the LLM's input context.
+* Why RAG does not normally modify LLM weights.
+* How the model processes retrieved context.
+* RAG vs fine-tuning vs long-context prompting.
+* Context quality vs context quantity.
+* Grounding and hallucination reduction.
+* Embedding model selection.
+* Retrieval and generation failure modes.
+* Context window management.
+* Cost, latency and accuracy trade-offs.
+* Basic RAG evaluation metrics.
+* Prompt injection and data privacy considerations in RAG.
+Demonstrate the complete lifecycle of a production-oriented RAG application, connecting document ingestion, retrieval, context construction, model inference and response generation.
+12. Teaching methodology
+For every important concept, follow this structure:
+1. Why this concept exists.
+2. What problem it solves.
+3. Simple intuitive explanation.
+4. Small numerical or practical example.
+5. JavaScript analogy or implementation wherever applicable.
+6. Actual engineering-level explanation.
+7. How the concept connects with other AI technologies.
+8. Where it is used in production.
+9. Common misconceptions.
+10. Interview questions and possible follow-up questions.
+11. Practical exercises or teach-back questions.
+Do not introduce unfamiliar technical terms without explaining them or establishing their prerequisites.
+Start with intuition, then progressively increase the technical depth.
+Avoid both extremes:
+* Oversimplified, surface-level explanations.
+* Excessively theoretical, research-oriented explanations.
+Use diagrams, execution flows, code examples and comparisons wherever they improve understanding.
+13. Interview preparation
+For each module, include:
+* Fundamental interview questions.
+* Intermediate conceptual questions.
+* Scenario-based engineering questions.
+* Tricky questions that expose misconceptions.
+* Common follow-up questions.
+* Strong interview-quality answers.
+* Questions requiring me to explain concepts in my own words.
+Prioritize questions relevant to junior and intermediate Applied AI Engineers, Generative AI Developers and full-stack developers building AI-powered products.
+Do not make me memorize answers without understanding them.
+14. Curriculum planning and integration
+Before teaching, prepare a structured learning roadmap containing:
+* Modules in their correct dependency order.
+* Topics and subtopics.
+* Expected learning outcomes.
+* Prerequisites.
+* Recommended depth for each topic.
+* Practical exercises.
+* Interview relevance.
+* Estimated learning hours.
+* Assessment and revision strategy.
+Classify every topic into one of three categories:
+* MUST KNOW: Required for an Applied AI Engineer.
+* SHOULD KNOW: Important for intermediate engineering and interviews.
+* GOOD TO KNOW: Useful awareness but not something I need to master immediately.
+Consider integrating this curriculum into my existing GhostPractice learning ecosystem and broader career roadmap.
+Do not unnecessarily duplicate topics I have already learned. However, do not skip a prerequisite merely because I have used a library that implements it.
+Learning how to use embeddings is not the same as understanding embeddings.
+Learning how to call an LLM API is not the same as understanding LLM inference.
+The final goal is to develop strong, practical, interview-ready AI engineering knowledge without becoming unnecessarily distracted by research-level Machine Learning.
+First present and critically review the curriculum. Then teach me incrementally, using assessments and teach-back before progressing.

@@ -5,8 +5,25 @@
 from langchain_community.vectorstores import FAISS
 from langchain_core.documents import Document
 from langchain_groq import ChatGroq
+from dotenv import load_dotenv
+import os
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_classic.retrievers.multi_query import MultiQueryRetriever
+
+# import logging
+
+# logging.basicConfig(level=logging.INFO)
+
+# logging.getLogger(
+#     "langchain_classic.retrievers.multi_query"
+# ).setLevel(logging.INFO)
+
+load_dotenv()
+
+api_key = os.getenv("GROQ_API_KEY")
+
+if not api_key:
+    raise RuntimeError("GROQ_API_KEY is missing")
 
 # Relevant health & wellness documents
 all_docs = [
@@ -41,14 +58,15 @@ vectorStore = FAISS.from_documents(
     embedding=embedding_model
 )
 llm = ChatGroq(
-    model="openai/gpt-oss-120b",
-    temperature=0
+    model="openai/gpt-oss-120b",    
+    api_key=api_key,
+    temperature=0.7
 )
 # Retrievers
 similarity_retriever = vectorStore.as_retriever(search_type="similarity", search_kwargs={"k": 3})
 
 multiquery_retriever = MultiQueryRetriever.from_llm(
-    retriever=vectorStore.as_retriever(search_type="similarity", search_kwargs={"k": 3}),
+    retriever=similarity_retriever,
     llm=llm
 )
 
@@ -56,9 +74,20 @@ multiquery_retriever = MultiQueryRetriever.from_llm(
 query = "How to improve energy levels and maintain balance?"
 
 # retrieve res
-similarity_results = similarity_retriever.invoke(query)
+# similarity_results = similarity_retriever.invoke(query)
 multiquery_results = multiquery_retriever.invoke(query)
 
-for i, doc in enumerate(similarity_results):
-    print(f"\n--- Similarity Result {i+1} ---")
+for i, doc in enumerate(multiquery_results):
+    print(f"\n--- Multi-Query Result {i+1} ---")
     print(doc.page_content)
+
+# from langchain_classic.retrievers.multi_query import (
+#     DEFAULT_QUERY_PROMPT
+# )
+# import inspect
+
+# print(inspect.getsource(
+#     MultiQueryRetriever.from_llm
+# ))
+
+# print("Default prompt",DEFAULT_QUERY_PROMPT.template)
