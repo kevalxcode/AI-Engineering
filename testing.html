@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Financial | Secure Your Future</title>
+    
+    <!-- Google Fonts for Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --primary-color: #0f172a; /* Deep Navy */
+            --secondary-color: #3b82f6; /* Bright Blue for accents */
+            --accent-color: #c29d0b; /* Muted Gold for wealth feel */
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+            --container-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        /* --- HEADER / NAV --- */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 15px;
+            color: var(--text-dark);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            padding-top: 140px; /* Space for fixed header */
+            padding-bottom: 80px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            display: flex;
+            align-items: center;
+            min-height: 90vh;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            color: var(--primary-color);
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        /* Hero Image Placeholder */
+        .hero-image-box {
+            position: relative;
+            height: 450px;
+            background-color: #e2e8f0;
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image-box img {
+            height: 100%;
+            object-fit: cover;
+            /* Placeholder styling if no image */
+            opacity: 0.6; 
+            background: url('https://images.unsplash.com/photo-1556761175-598343d6c87e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1632&q=80') center/cover;
+        }
+
+        /* --- TRUST / STATS SECTION --- */
+        .stats-bar {
+            background: var(--primary-color);
+            color: white;
+            padding: 40px 0;
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+            gap: 40px;
+        }
+
+        .stat-item h3 { font-size: 36px; font-weight: 700; color: var(--secondary-color); margin-bottom: 5px; }
+        .stat-item p { font-size: 14px; opacity: 0.8; }
+
+        /* --- SERVICES SECTION --- */
+        .services {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 60px;
+        }
+
+        .section-header h2 { font-size: 32px; margin-bottom: 16px; color: var(--primary-color); }
+        .section-header p { color: var(--text-light); }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            border-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+
+        .icon-box {
+            width: 56px;
+            height: 56px;
+            background: #eff6ff;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+        
+        .icon-box svg { width: 28px; height: 28px; fill: var(--secondary-color); }
+
+        .service-card h3 { font-size: 20px; margin-bottom: 12px; color: var(--primary-color); }
+        .service-card p { color: var(--text-light); font-size: 15px; }
+
+        /* --- CTA SECTION --- */
+        .cta-section {
+            background: var(--bg-light);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-box {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .cta-box h2 { font-size: 36px; margin-bottom: 16px; color: var(--primary-color); }
+        .cta-box p { color: var(--text-light); margin-bottom: 32px; }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-brand p { color: #94a3b8; margin-top: 16px; font-size: 14px; max-width: 300px; }
+        
+        .footer-col h4 { font-size: 16px; margin-bottom: 20px; font-weight: 600; }
+        .footer-col ul li { margin-bottom: 12px; }
+        .footer-col ul li a { color: #94a3b8; font-size: 14px; transition: var(--transition); }
+        .footer-col ul li a:hover { color: white; }
+
+        .copyright { text-align: center; color: #64748b; font-size: 13px; }
+
+        /* --- RESPONSIVE DESIGN (Mobile) --- */
+        @media (max-width: 900px) {
+            .hero-grid, .stats-grid, .services-grid, .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-links { display: none; } /* Simplified for demo - normally would become a burger menu */
+            .logo { flex-grow: 1; } 
+            
+            .hero-content h1 { font-size: 36px; }
+            .hero-image-box { height: 250px; order: -1; } /* Move image up on mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <!-- Simple Logo Icon -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="24" rx="6" fill="#3b82f6"/>
+                        <path d="M7 12L10 15L17 8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Nexus<span style="color:var(--secondary-color)">.</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="#services">Services</a>
+                    <a href="#about">About Us</a>
+                        <a href="#insights">Market Insights</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="nav-buttons" style="display:flex; gap:10px;">
+                    <a href="#" style="font-weight:600">Log in</a>
+                    <a href="#" class="btn btn-primary">Open Account</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Wealth Management for the Modern Era</h1>
+                    <p>Experience seamless digital banking and expert financial planning designed to grow your assets securely.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary">Start Investing</a>
+                        <a href="#" class="btn btn-outline">View Fees</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-box">
+                    <!-- Using a placeholder image from Unsplash -->
+                    <img src="https://images.unsplash.com/photo-1556761175-598343d6c87e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1632&q=80" alt="Modern Finance">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Stats Bar -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>$2B+</h3>
+                    <p>Assets Managed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99.9%</h3>
+                    <p>Uptime Guarantee</p>
+                </div>
+                <div class="stat-item">
+                    <h3>2M+</h3>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Built for your Financial Goals</h2>
+                <p>We provide the infrastructure you need to make informed decisions with confidence.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 
+1.83 3.75 3.75 1.83-1.83z"/></svg>
+                    </div>
+                    <h3>Wealth Advisory</h3>
+                    <p>Personalized strategies curated by top-tier financial experts to maximize your long-term potential.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6l2.29 2.29-4.88 4.85-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg>
+                    </div>
+                    <h3>Secure Investments</h3>
+                    <p>Solidified portfolios with military-grade security ensuring your assets are always safe.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 
+16H8V7h11v14z"/></svg>
+                    </div>
+                    <h3>Penny Stock Trading</h3>
+                    <p>Access to premium stock markets and low transaction fees designed for active traders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container cta-box">
+            <h2>Ready to take control?</h2>
+            <p>Join thousands of investors who trust Nexus for their financial freedom.</p>
+            <a href="#" class="btn btn-primary">Open an Account</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Nexus.</h3>
+                    <p>Empowering your financial future with technology and expertise. Secure, simple, and scalable.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Support Center</a></li>
+                        <li><a href="#">Market Data</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">hello@nexus.com</a></li>
+                        <li><a href="#">+1 (555) 123-4567</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 Nexus Financial Firm. All rights reserved. Privacy Policy | Terms of Service
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

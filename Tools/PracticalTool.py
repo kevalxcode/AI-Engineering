@@ -64,8 +64,54 @@ tools = [exchange_rate, conversion]
 llm_with_tools = llm.bind_tools(tools)
 
 rprint('after binding:- ', llm_with_tools)
-
-
-
+                
+messages = [HumanMessage("Can you convert the 87 Dollar to ruppess?")]
 
 #4. Handle tool calls in loop and pass results back to llm
+
+res1 = llm_with_tools.invoke(messages)
+rprint("res1 ", res1)
+# res1 return me the like which tool to call based on user query like exchange_rate fn
+
+messages.append(res1)
+
+exchange_call = exchange_rate.invoke(res1.tool_calls[0])
+rprint("exchange_call ", exchange_call)
+# this exchange_call simple call that function and take the value what it returning like ToolMessage
+
+messages.append(exchange_call)
+
+res2 = llm_with_tools.invoke(messages)
+# Here again all hisotyr we give to the LLM 
+rprint("res2 ", res2)
+
+res3 = conversion.invoke(res2.tool_calls[0])
+
+print("res3 ", res3.content)
+
+
+# Tool Calling Flow
+
+# 1. Create the tools using @tool.
+
+# 2. Bind all available tools with the LLM.
+
+# 3. Take the user query and store it in the messages list.
+
+# 4. Invoke llm_with_tools with messages.
+#    The LLM decides which tool to call (if needed)
+#    and generates the required argument values.
+
+# 5. Append the returned AIMessage to messages.
+
+# 6. Execute the selected tool by passing the tool_call.
+#    This returns a ToolMessage containing the result.
+
+# 7. Append the ToolMessage to messages.
+
+# 8. Invoke llm_with_tools again with the updated messages.
+
+# 9. If the LLM requests another tool, repeat steps 5-8.
+
+# 10. If no more tool calls are required,
+#     return the final AIMessage.content to the user.
