@@ -1,0 +1,817 @@
+Keval, after researching YouTube's official documentation, recent product updates, creator interviews, growth case studies and your competitor Exploded Works, I found something important:
+
+**We have been spending too much time optimizing videos after creating them, when a significant part of successful YouTube growth happens before production even begins.**
+
+There are several research and analytics features inside YouTube Studio that we haven't been using effectively.
+
+# **1. What actually matters for YouTube growth in 2026?**
+
+YouTube officially evaluates content performance through three broad categories:
+
+- **Appeal:** Do people choose to watch?
+- **Engagement:** Do they continue watching?
+- **Satisfaction:** Do they enjoy what they watched?
+
+These are combined with individual viewer interests, viewing history, competition and topic demand.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help+1
+
+
+
+Here is how I would prioritize everything for System Decoded.
+
+| Factor                          | Importance                   | Primary purpose                                       |
+| ------------------------------- | ---------------------------- | ----------------------------------------------------- |
+| Topic demand                    | Critical                     | Determines the potential audience                     |
+| Unique video concept            | Critical                     | Gives viewers a reason to choose us over competitors  |
+| Thumbnail                       | Critical                     | Earns attention                                       |
+| Title                           | Critical                     | Communicates the subject and creates curiosity        |
+| Opening 30 seconds              | Critical                     | Converts clicks into continued viewing                |
+| Script and storytelling         | Critical                     | Sustains viewer interest                              |
+| Visual quality                  | Very high for our niche      | Makes complex engineering understandable              |
+| Viewer satisfaction             | Critical                     | Supports continued discovery                          |
+| Audience overlap between videos | Very high                    | Builds returning viewers                              |
+| Description                     | Medium                       | Provides context and improves search relevance        |
+| Subtitles                       | Useful                       | Improves accessibility and comprehension              |
+| End screens                     | Useful                       | Encourages viewers to watch another video             |
+| Playlists                       | Useful                       | Organizes related videos                              |
+| Hashtags                        | Secondary                    | Connects related content                              |
+| Tags                            | Low                          | Helps with spelling variants and topic identification |
+| Upload timing                   | Low for long-term growth     | May help initial viewership                           |
+| Channel category                | Secondary                    | Describes the content                                 |
+| Channel country setting         | No organic targeting benefit | Administrative setting                                |
+| Paid promotion                  | Separate from organic growth | Paid audience acquisition                             |
+
+These priorities are my strategic assessment, not official algorithm weightings. YouTube does not publish a percentage-based ranking formula.
+
+# **2. The most important new YouTube Studio feature we should use**
+
+## **Research Tab — updated November 2026**
+
+This is probably the feature you were referring to.
+
+On **November 13, 2026**, YouTube Insider published a video introducing its redesigned Research tab:
+
+[**New! Research Tab in YouTube Studio**](https://www.youtube.com/watch?v=5YcNzpZwHmo\&utm_source=chatgpt.com)
+
+The newer Research tab includes competitor discovery, breakout videos, Outlier Scores, filters and direct Ask Studio integration.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube
+
+
+
+### **Where to find it**
+
+Open [YouTube Studio](https://studio.youtube.com/?utm_source=chatgpt.com) on your computer:
+
+**Insights → Research**
+
+Depending on whether your account has received the updated interface, you may still see:
+
+**Analytics → Trends**
+
+### **Features we should actively use**
+
+| Feature                | How it helps System Decoded                                                          |
+| ---------------------- | ------------------------------------------------------------------------------------ |
+| Outlier Score          | Identifies videos performing unusually well compared with a creator's normal uploads |
+| More like this         | Finds additional videos similar to a successful concept                              |
+| Channel age            | Finds comparatively new competitors                                                  |
+| Subscriber filter      | Helps discover smaller creators succeeding without millions of subscribers           |
+| Upload date            | Distinguishes recent opportunities from older successes                              |
+| Duration               | Compares relevant long-form formats                                                  |
+| Watched by my viewers  | Finds videos your existing audience watches on other channels                        |
+| Videos vs. Shorts      | Prevents mixing incompatible performance data                                        |
+| Ask Studio integration | Helps analyze successful topics and packaging                                        |
+
+These functions are documented directly by YouTube.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+## **3. Understand Outlier Scores — this could change how we select topics**
+
+Suppose there are three channels.
+
+| Channel | Typical video views | Specific video views | Illustrative outlier ratio |
+| ------- | ------------------- | -------------------- | -------------------------- |
+| A       | 1,000,000           | 1,500,000            | 1.5×                       |
+| B       | 10,000              | 200,000              | 20×                        |
+| C       | 500                 | 50,000               | 100×                       |
+
+Most beginners would investigate Channel A because it has the highest views.
+
+**I would investigate Channels B and C first.**
+
+Their videos have substantially exceeded their usual performance, suggesting that the particular idea, packaging, execution or market timing may have attracted viewers beyond their established audience.
+
+YouTube's Research tool provides an Outlier Score specifically for identifying unusually successful videos relative to previous uploads.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+For System Decoded, I would initially experiment with:
+
+| Research filter | Suggested starting point        |
+| --------------- | ------------------------------- |
+| Content type    | Videos                          |
+| Outlier Score   | 3× or higher                    |
+| Video views     | 20,000+                         |
+| Subscribers     | Under 100,000                   |
+| Upload date     | Past 90 days                    |
+| Duration        | 5–35 minutes                    |
+| Channel age     | Prefer newer channels initially |
+
+Then broaden the filters if there are too few results.
+
+These are our proposed research filters, not universal success thresholds.
+
+# **4. Very important discovery about Exploded Works**
+
+I directly opened their live YouTube channel again and found the following results.
+
+[Exploded Works](https://www.youtube.com/@explodedworks/videos?utm_source=chatgpt.com)
+
+**Public channel snapshot: December 21, 2026**
+
+- Approximately **50,300 subscribers**
+- 25 published videos
+- A consistent original brand based on explaining physical systems through 3D animation
+
+| Video                                     | Public views | Approximate upload age |
+| ----------------------------------------- | ------------ | ---------------------- |
+| How AI Actually Works                     | 1,061,075    | 5–6 days               |
+| How WiFi Actually Works                   | 940K         | 2 weeks                |
+| How Fuel Is Actually Made From Crude Oil  | 889K         | 2 weeks                |
+| How the Internet Actually Works           | 859K         | 1 month                |
+| How Electricity Actually Works            | 666K         | 3 weeks                |
+| How a Transmission Works                  | 374K         | 1 month                |
+| How Phone Signal Actually Works           | 257K         | 12 days                |
+| How Computers Actually Work               | 236K         | 1 month                |
+| How Planes Find Their Way                 | 156K         | 1 month                |
+| Where Your Trash Actually Goes            | 102K         | 9 days                 |
+| How Cars Are Actually Made                | 76K          | 3 weeks                |
+| How GPS Actually Works                    | 67K          | 2 days                 |
+| How a Jet Engine Works                    | 43K          | 1 month                |
+| How Money Is Actually Made                | 17K          | 1 month                |
+| How the B-2 Stealth Bomber Actually Works | 6.6K         | 1 month                |
+
+These are observed public counts, not estimated earnings or private analytics.
+
+### **What is particularly interesting?**
+
+The same channel, using a broadly consistent 3D visual identity, has achieved:
+
+- Over **1 million views** on an AI video.
+- Around **17,000 views** on a money-manufacturing video.
+- Around **6,600 views** on a military aircraft video.
+
+**That is strong evidence that premium 3D animation alone does not guarantee a successful video.**
+
+Topic selection, accessibility, packaging, timing and execution still matter.
+
+We cannot identify the precise cause of the differences without the creator's private analytics, but we can learn much more from comparing their successes and weaker performers than from studying only their most popular videos.
+
+# **5. Direct comparison: Their AI documentary versus ours**
+
+Their video:
+
+[**How AI Actually Works (3D Animation)**](https://www.youtube.com/watch?v=OkzLRwFWHAQ\&utm_source=chatgpt.com)
+
+Our video:
+
+[**How ChatGPT Actually Works: From Your Question to an Answer**](https://www.youtube.com/watch?v=5eop73YXuDM\&utm_source=chatgpt.com)
+
+| Factor              | System Decoded                      | Exploded Works                                                        |
+| ------------------- | ----------------------------------- | --------------------------------------------------------------------- |
+| Subject             | ChatGPT workings                    | General AI workings                                                   |
+| Scope               | Question-to-answer journey          | Question-to-answer journey plus deeper model and hardware explanation |
+| Duration            | 8:56                                | 27:58                                                                 |
+| Visual approach     | 2D/2.5D animation                   | Advertised 3D animation                                               |
+| Technical reference | General AI system                   | Published Llama architecture                                          |
+| Physical case study | Representative AI hardware          | Specific chips, cabinets and Microsoft data center in Wisconsin       |
+| Thumbnail           | ChatGPT emblem and hardware cutaway | AI chip with exposed internal components                              |
+| Audience promise    | Accessible explanation              | Detailed technical exploration                                        |
+
+Their published chapters cover tokenization, embeddings, attention, reasoning, GPUs, AI data centers, training and hallucinations. Their description also distinguishes published model architecture from ChatGPT's proprietary implementation.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube
+
+
+
+### **What should we learn?**
+
+Our opportunity is not merely to make the same script in 3D.
+
+We need:
+
+- More compelling visual demonstrations.
+- A distinct editorial angle.
+- Better storytelling around real engineering constraints.
+- Specific real-world systems where technical details are publicly documented.
+- Greater depth where it enhances viewer understanding.
+
+However, this doesn't mean every documentary should be 28 minutes. Longer videos work only when the additional material is valuable.
+
+## **Another competitor worth studying: Silicon Up Close**
+
+[**What Happens Inside an AI Chip When You Ask a Question**](https://www.youtube.com/watch?v=oBKrR3i6jWM\&utm_source=chatgpt.com)
+
+The publicly indexed video had approximately **1.26 million views**, while its channel showed approximately 21,200 subscribers at retrieval.
+
+Its concept takes viewers from a data center through a GPU, memory, wiring and transistors down to the atomic scale. The description also documents original 3D work, licensed imagery and technical limitations.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube
+
+
+
+This is a valuable competitor because it demonstrates a narrower approach to the same general AI audience.
+
+**Exploded Works explains the entire system. Silicon Up Close explores one part of the system in extraordinary depth.**
+
+We can develop our own distinct approach around engineering problems and the mechanisms that solve them.
+
+# **6. Finding genuine content gaps**
+
+A content gap does not simply mean nobody has made a video about a particular subject.
+
+YouTube explains that gaps can exist when relevant results are missing, outdated or inadequate. Its older Trends interface specifically includes content-gap insights for Shorts.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+For us, there are six useful kinds of gaps:
+
+| Gap               | Example                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Topic gap         | An emerging technology that few creators have explained         |
+| Visual gap        | Existing explainers have inadequate visual demonstrations       |
+| Knowledge gap     | Videos describe what happens but not why                        |
+| Depth gap         | Existing videos simplify the subject too much                   |
+| Accessibility gap | Existing videos are understandable only to engineers            |
+| Timeliness gap    | Existing explanations predate significant technological changes |
+
+### **Example: GPS**
+
+Instead of immediately creating:
+
+> How GPS Actually Works
+
+We investigate whether viewers are interested in more specific unanswered questions:
+
+- How GPS Works Without Internet
+- Why GPS Needs Einstein's Theory of Relativity
+- How Your Phone Knows Where You Are Indoors
+- Why GPS Sometimes Shows the Wrong Location
+- How GPS Satellites Keep Time
+- How Your Phone Uses Multiple Navigation Systems
+
+These are **potential gaps to validate**, not confirmed gaps.
+
+A more focused question could give us a stronger reason to exist alongside the broader competing documentaries.
+
+# **7. Genuine YouTube creators and videos I recommend studying**
+
+I would not recommend following dozens of growth influencers. I selected these sources because each teaches something specifically useful for our channel.
+
+## **Tier 1 — YouTube's own product and algorithm team**
+
+### **1. YouTube Insider — YouTube Algorithm 2026**
+
+[YouTube Algorithm 2026 - What Creators Need to Know](https://www.youtube.com/watch?v=rHLjxrbXmmY\&utm_source=chatgpt.com)
+
+Published September 1, 2026, featuring Todd Beaupré, YouTube's senior director of growth and discovery.
+
+**This is my number-one recommendation.**
+
+| Timestamp                                                                             | Subject                                        |
+| ------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| [3:06](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=186s\&utm_source=chatgpt.com)   | Whether slow initial performance ruins a video |
+| [5:48](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=348s\&utm_source=chatgpt.com)   | Short-term analytics                           |
+| [9:57](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=597s\&utm_source=chatgpt.com)   | Recommendation signals                         |
+| [22:06](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=1326s\&utm_source=chatgpt.com) | Publishing off-topic content                   |
+| [23:43](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=1423s\&utm_source=chatgpt.com) | Multiple content types                         |
+| [28:34](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=1714s\&utm_source=chatgpt.com) | Suggested traffic                              |
+| [31:47](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=1907s\&utm_source=chatgpt.com) | Discovery for new creators                     |
+| [37:04](https://www.youtube.com/watch?v=rHLjxrbXmmY\&t=2224s\&utm_source=chatgpt.com) | Understanding CTR                              |
+
+This directly addresses many of the uncertainties we've discussed.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube
+
+
+
+### **2. YouTube Insider — New Research Tab**
+
+[Watch the November 2026 update](https://www.youtube.com/watch?v=5YcNzpZwHmo\&utm_source=chatgpt.com)
+
+Learn how to research competitors, find outliers, explore related successful videos and use the native YouTube tools before production.
+
+### **3. YouTube Creators — A/B Testing**
+
+[Watch the official A/B testing tutorial](https://www.youtube.com/watch?v=jKRiib3Xzoo\&utm_source=chatgpt.com)
+
+YouTube now allows eligible creators to test up to three titles, thumbnails or combinations.
+
+**The winning option is evaluated using watch time, rather than simply choosing whichever has the highest CTR.**&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+## **Tier 2 — Professional YouTube strategists**
+
+### **4. Paddy Galloway — Idea selection and packaging**
+
+[The New Rules of YouTube — Colin and Samir](https://www.youtube.com/watch?v=L9CO1FcRHCM\&utm_source=chatgpt.com)
+
+| Timestamp | What to study                     |
+| --------- | --------------------------------- |
+| 06:51     | Importance of ideas and packaging |
+| 12:05     | Title and thumbnail strategies    |
+| 19:36     | Developing many ideas             |
+| 34:20     | Competition                       |
+| 42:02     | Experimentation                   |
+| 45:32     | Feedback                          |
+| 1:18:25   | Hooks                             |
+
+Paddy's useful approach is researching unusual successes, developing multiple concepts and validating packaging before expensive production. His separate creator interviews also discuss the psychology behind clicks.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube+1
+
+
+
+### **5. vidIQ — Small channel growth**
+
+[Everyone’s Wrong About Small Channels Right Now](https://www.youtube.com/watch?v=C3rJgtloS1k\&utm_source=chatgpt.com)
+
+Published August 14, 2026.
+
+It examines five relatively small channels that reportedly experienced significant growth and discusses their different approaches.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube
+
+
+
+Also study:
+
+[The New Way to Get Views as a Small Channel](https://www.youtube.com/watch?v=RapEb8gBgq0\&utm_source=chatgpt.com)
+
+Focus particularly on finding and researching outliers.
+
+**Caution:** vidIQ sells creator tools. Its examples can be educational, but they are selected successes rather than controlled evidence that the same strategies work for everyone. We don't need to purchase a subscription yet because YouTube Studio now offers several comparable research functions.
+
+### **6. Jake Thomas — Title psychology**
+
+[Creator Science: YouTube title expert shares his secrets for getting clicks](https://creatorscience.com/podcast/jake-thomas-2/?utm_source=chatgpt.com)
+
+His interview explores curiosity, viewer psychology and the differences between packaging educational and entertainment content.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://creatorscience.com\&sz=32)
+
+creatorscience.com
+
+
+
+For System Decoded, watch how good titles create interest without making exaggerated claims.
+
+## **Tier 3 — Storytelling and production quality**
+
+### **7. Film Booth**
+
+[I BLEW UP A YouTube Channel As Fast As I Could](https://www.youtube.com/watch?v=nkgomMdeb9E\&utm_source=chatgpt.com)
+
+[Film Booth channel](https://www.youtube.com/@FilmBooth?utm_source=chatgpt.com)
+
+Useful for educational entertainment, maintaining attention and making informative content more engaging.
+
+Ed Lawrence has since shifted towards Creator Booth, so Film Booth's older videos are better treated as storytelling and production education rather than current algorithm documentation.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.youtube.com\&sz=32)
+
+YouTube
+
+
+
+### **8. Hayden Hillier-Smith**
+
+[HillierSmith channel](https://www.youtube.com/@HillierSmith?utm_source=chatgpt.com)
+
+Recommended video:
+
+**The Editing That Makes Your Story 10x Deeper**
+
+Good resource for understanding why editing should support storytelling rather than artificially introducing constant transitions, camera movements and visual effects.
+
+### **My viewing priority**
+
+Start with the **2026 YouTube algorithm interview**, the **November Research tab update**, and the **Paddy Galloway interview**.
+
+Those three are most immediately relevant to your current stage.
+
+I verified the resources through their public listings, published chapters, available transcripts and interviews. I have not watched every recommended video in its entirety, so I am not presenting them as independently validated growth experiments.
+
+# **8. Underused YouTube Studio features that could help us**
+
+| Feature                       | Where to find it              | What to do                                         |
+| ----------------------------- | ----------------------------- | -------------------------------------------------- |
+| Research                      | Insights → Research           | Find high-performing concepts                      |
+| More like this                | Research video results        | Expand a promising research direction              |
+| Outlier Score                 | Research filters              | Discover breakout videos                           |
+| Ask Studio                    | Studio assistant              | Analyze your own channel and search across YouTube |
+| Content suggesting this video | Video Insights → Reach        | Identify videos generating Suggested traffic       |
+| YouTube Search terms          | Video Insights → Reach        | Discover actual searches leading to your video     |
+| Audience watches              | Analytics/Insights → Audience | Find related videos viewers consume                |
+| Channels audience watches     | Audience                      | Discover competitors and adjacent niches           |
+| Title and thumbnail testing   | Video Details                 | Test alternative packaging                         |
+| Retention dips and spikes     | Video Insights → Engagement   | Diagnose exact weak or strong scenes               |
+| Detailed retention activity   | Retention → See More          | Examine where viewers start and stop               |
+| End screens                   | Video Editor                  | Link to the next related documentary               |
+| Related Video                 | Short Details                 | Connect Shorts to long-form documentaries          |
+| Hype                          | Eligible YPP channels         | Additional discovery from enthusiastic viewers     |
+
+The Reach reports can reveal specific search queries and videos leading to Suggested traffic, while audience reports can reveal complementary channels and subjects.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help+1
+
+
+
+One additional opportunity is **Hype**, which supports eligible YPP creators with 500–500,000 subscribers, including in India, the USA, UK and other target markets. It applies during the first seven days of eligible uploads. We are not eligible yet, but it is worth remembering for later.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+# **9. How titles, thumbnails, descriptions, hashtags and tags should actually be used**
+
+## **Example topic: AI memory**
+
+Suppose we research why modern AI chips need specialized high-bandwidth memory.
+
+### **Title options**
+
+| Approach              | Title                                           |
+| --------------------- | ----------------------------------------------- |
+| Search-oriented       | How High-Bandwidth Memory Works Inside AI Chips |
+| Broad curiosity       | Why AI Chips Need So Much Memory                |
+| Engineering trade-off | Why Faster AI Chips Aren't Enough               |
+
+### **Thumbnail concepts**
+
+- A detailed GPU cutaway showing stacked memory chips.
+- A glowing data bottleneck between the processor and memory.
+- A visual comparison between a conventional memory system and stacked HBM.
+
+The thumbnail does not have to contain text if the concept communicates itself clearly.
+
+### **Description**
+
+The first few lines should naturally explain the subject, using relevant terminology such as AI chips, GPU memory and high-bandwidth memory.
+
+YouTube recommends emphasizing one or two central terms rather than stuffing a description with unrelated keywords.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+### **Hashtags**
+
+```
+#AIChips #Engineering #Semiconductors
+```
+
+### **Tags**
+
+```
+high bandwidth memory, how ai chips work, hbm explained,
+gpu memory, semiconductor technology, ai hardware,
+memory bandwidth, engineering explained
+```
+
+YouTube says that tags primarily help with spelling variations. Hashtags support related-content discovery, but adding excessive or irrelevant hashtags is not a growth strategy.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help+1
+
+
+
+**The major business decision must happen before creating the description or tags: is this genuinely a compelling documentary concept?**
+
+# **10. Build a research-first workflow for Claude**
+
+With our current approach, we select a subject, create a script, generate animation, then optimize the packaging.
+
+I would change that workflow.
+
+\#chatgpt-mermaid-\_r_7do\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_7do\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_7do\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_7do\_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-\_r_7do\_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_7do\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_7do\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_7do\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_7do\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_7do\_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_7do\_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_7do\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_7do\_ p{margin:0;}#chatgpt-mermaid-\_r_7do\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_7do\_ .label text,#chatgpt-mermaid-\_r_7do\_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ .node rect,#chatgpt-mermaid-\_r_7do\_ .node circle,#chatgpt-mermaid-\_r_7do\_ .node ellipse,#chatgpt-mermaid-\_r_7do\_ .node polygon,#chatgpt-mermaid-\_r_7do\_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .rough-node .label text,#chatgpt-mermaid-\_r_7do\_ .node .label text,#chatgpt-mermaid-\_r_7do\_ .image-shape .label,#chatgpt-mermaid-\_r_7do\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_7do\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .rough-node .label,#chatgpt-mermaid-\_r_7do\_ .node .label,#chatgpt-mermaid-\_r_7do\_ .image-shape .label,#chatgpt-mermaid-\_r_7do\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_7do\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_7do\_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_7do\_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_7do\_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-\_r_7do\_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-\_r_7do\_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-\_r_7do\_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-\_r_7do\_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-\_r_7do\_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_7do\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_7do\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_7do\_ .icon-shape,#chatgpt-mermaid-\_r_7do\_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-\_r_7do\_ .icon-shape p,#chatgpt-mermaid-\_r_7do\_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-\_r_7do\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_7do\_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-\_r_7do\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_7do\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_7do\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_7do\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_7do\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_7do\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_7do\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_7do\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_7do\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_7do\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_7do\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_7do\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_7do\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_7do\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .node rect,#chatgpt-mermaid-\_r_7do\_ .node circle,#chatgpt-mermaid-\_r_7do\_ .node ellipse,#chatgpt-mermaid-\_r_7do\_ .node polygon,#chatgpt-mermaid-\_r_7do\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_7do\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_7do\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_7do\_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_7do\_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_7do\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Market and competitorresearchIdentify opportunitiesValidate concepts andpackagingResearch and fact-checkScript and storyboardAnimation and productionQuality reviewPublishAnalyze actual performance
+
+## **Every candidate topic should be evaluated**
+
+| Criteria                      | Proposed score |
+| ----------------------------- | -------------- |
+| Evidence of demand            | 25             |
+| Western audience relevance    | 15             |
+| Competitive opportunity       | 15             |
+| Visual storytelling potential | 15             |
+| Title and thumbnail potential | 10             |
+| Evergreen value               | 10             |
+| Production feasibility        | 5              |
+| Research availability         | 5              |
+| **Total**                     | **100**        |
+
+I would ask Claude to investigate candidates scoring around 75 or higher before committing to expensive production.
+
+This is an internal decision-making framework. It is not a prediction of views or an algorithm score.
+
+## **What competitor research should record**
+
+For every promising topic, collect approximately 10–15 relevant videos and document:
+
+- Channel name, size and video URL.
+- Publication date and current views.
+- Video length.
+- Other recent video performance.
+- Outlier Score, where available.
+- Title structure.
+- Thumbnail concept.
+- Opening hook.
+- Story progression.
+- Visual approach.
+- Comments revealing unanswered questions.
+- What our original documentary could add.
+
+Include underperforming competitors, not just successful ones. Otherwise, we will repeatedly mistake survivorship bias for proven strategy.
+
+# **11. Exact prompts to give Ask Studio**
+
+Ask Studio has access to the YouTube-wide research capabilities behind the newer Research tab, although its answers still require verification.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help+1
+
+
+
+## **Prompt 1 — Diagnose our current channel**
+
+```
+Act as a YouTube growth analyst for System Decoded.
+
+Analyze all my published long-form videos using actual
+available channel data.
+
+Separate organic traffic from paid promotion traffic.
+
+For each video, analyze:
+- Impressions by traffic source
+- Browse and Suggested distribution
+- CTR
+- Average view duration
+- Audience retention
+- First 30-second retention
+- Search terms
+- Audience countries
+- Subscribers gained
+
+Identify whether the primary issue is limited distribution,
+topic demand, audience mismatch, title and thumbnail appeal,
+or viewer retention.
+
+Clearly distinguish verified facts from hypotheses.
+If there is insufficient data, say so.
+Do not invent metrics or recommendations based on
+unavailable data.
+```
+
+## **Prompt 2 — Find our next breakout opportunity**
+
+```
+Research recent high-performing English-language long-form
+videos in engineering, science, AI hardware, aviation,
+computing, telecommunications and hidden infrastructure.
+
+Prioritize smaller and relatively new channels whose videos
+significantly exceed their typical performance.
+
+Find at least 20 promising topic opportunities.
+
+Include video links, publication dates, views, channel size,
+outlier scores where available, topic angles, packaging
+patterns and competing videos.
+
+Investigate underserved questions and areas where existing
+videos could be improved through original, technically
+accurate visual storytelling.
+
+Our primary target audience is American, British, Canadian,
+Australian and European technology enthusiasts.
+
+Do not restrict the research to the example categories.
+Explore adjacent opportunities if evidence supports them.
+```
+
+## **Prompt 3 — Compare our video against competitors**
+
+```
+Compare my selected long-form video against successful and
+underperforming videos on the same or closely related topic.
+
+Analyze the differences in:
+- Topic positioning
+- Audience appeal
+- Title and thumbnail
+- Opening promise
+- Technical depth
+- Storytelling
+- Video duration
+- Visual presentation
+- Search intent
+- Potential competitive advantages
+
+Do not claim access to competitors' private CTR, retention,
+revenue or audience geography unless genuinely available.
+
+Recommend specific improvements for our next production
+and distinguish evidence from assumptions.
+```
+
+## **Prompt 4 — Discover audience overlap**
+
+```
+Based on my actual channel analytics and relevant YouTube
+research, identify which topics are most likely to appeal
+to the same engineering and technology audience.
+
+Investigate connections between AI chips, data centers,
+computers, electricity, GPS, Wi-Fi, fiber optics, aviation,
+infrastructure and other related topics.
+
+Recommend a six-video sequence that can build repeat
+viewership while allowing controlled experimentation.
+
+Explain the evidence behind each recommendation.
+
+Do not assume that a topic will work merely because
+another creator achieved high views.
+```
+
+# **12. How to diagnose poor performance properly**
+
+YouTube says that half of channels and videos have an impressions CTR somewhere within **2–10%**, but newer videos and smaller channels can experience much wider variation. Traffic sources also substantially affect CTR.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+Therefore, there is no universal rule that a video below 5% CTR has failed.
+
+| Situation                                    | Possible explanation                                        | What to investigate                     |
+| -------------------------------------------- | ----------------------------------------------------------- | --------------------------------------- |
+| Very low impressions                         | Limited audience matching, competition or insufficient data | Topic and traffic-source evidence       |
+| Sufficient impressions but weak CTR          | Weak packaging or irrelevant audience                       | Test titles and thumbnails              |
+| Strong CTR but poor opening retention        | Video doesn't meet initial expectations                     | Hook, visual payoff and narration       |
+| Good introduction but sharp midpoint decline | Repetitive visuals or confusing explanation                 | Exact retention timestamps              |
+| High retention but low distribution          | Narrow appeal or strong competition                         | Topic demand and comparisons            |
+| Many Shorts views but few subscribers        | Content isn't establishing a channel reason to return       | Related long-form topics                |
+| High views but limited Western audience      | Topic or language attracting a different audience           | Geography-specific comparisons          |
+| One video breaks out                         | A promising concept or format                               | Produce related but distinct follow-ups |
+
+YouTube's retention reports can include comparisons with videos of similar lengths, second-by-second retention and detailed viewing activity. Some automatically highlighted key moments require at least 100 views, so missing results on our small channel are not necessarily a problem.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+Given our last verified snapshot of only **29 combined long-form views**, it is much too early to diagnose our biggest bottleneck confidently.
+
+# **13. Don't ignore monetization guidelines while growing**
+
+Our YPP objective makes originality especially important.
+
+YouTube's monetization guidance specifically identifies generic AI-generated material, repetitive templates and videos lacking meaningful original value as potential grounds for ineligibility. However, channels can use recurring formats if each video's substance is meaningfully different.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Studio App Help Center
+
+
+
+For Claude, this means:
+
+- Reusable rendering libraries are good.
+- Reusable camera and lighting systems are good.
+- Consistent branding is good.
+- Reusing nearly identical scripts, scenes and storytelling with minor topic substitutions is risky.
+- Every documentary should demonstrate original research, explanations and meaningful visual work.
+
+AI disclosure itself does not automatically restrict reach or monetization.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+I also reconfirmed the official February 2027 YPP changes:
+
+| Requirement                     | Currently  | From Feb 1, 2027, for new applicants |
+| ------------------------------- | ---------- | ------------------------------------ |
+| Subscribers                     | 1,000      | 1,000                                |
+| Qualified long-form watch hours | 4,000      | 8,000                                |
+| Alternative Shorts threshold    | 10 million | 20 million                           |
+
+The updated entry requirements are confirmed in YouTube's official announcement.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+At five minutes of average watch duration, our approximate watch-hour requirements alone are:
+
+- 4,000 hours: **48,000 qualifying long-form views**
+- 8,000 hours: **96,000 qualifying long-form views**
+
+This does not account for the separate subscriber requirement.
+
+Don't sacrifice documentary quality simply to rush towards the deadline.
+
+# **14. My recommended strategy for the next 30 days**
+
+Instead of changing the existing four videos again, run a focused production and learning cycle.
+
+### **Suggested research candidates**
+
+| Week           | Candidate long-form topic                            |
+| -------------- | ---------------------------------------------------- |
+| 1              | Why AI Chips Need So Much Memory                     |
+| 2              | How Wi-Fi Connects Your Devices to the Internet      |
+| 3              | Why GPS Satellites Need Extremely Accurate Clocks    |
+| 4              | How Submarine Internet Cables Carry the World's Data |
+| Optional fifth | Why AI Data Centers Are Difficult to Cool            |
+
+These are a starting shortlist. Claude should independently validate and replace these topics if Research and Ask Studio reveal stronger opportunities.
+
+For each long video, create relevant Shorts demonstrating individual fascinating mechanisms, then link them to the corresponding documentary using YouTube's native Related Video feature. This requires advanced feature access.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+YouTube Help
+
+
+
+# **My final conclusion**
+
+The most important change I recommend for **System Decoded** is this:
+
+**Stop treating YouTube growth primarily as a metadata or video-production problem. Start treating it as a market-research, creative-execution and measurable-experimentation problem.**
+
+We now have:
+
+- **YouTube Research and Ask Studio:** Market evidence and actual channel analytics.
+- **ChatGPT:** Independent competitor research, strategic judgment and review.
+- **Claude:** Research, creative direction, script development, visual engineering and production.
+- **You as owner:** Final editorial and publishing decisions.
+
+We should learn from Exploded Works without copying its videos, and establish our own recognizable approach to visualizing engineering.
+
+I would neither change our niche nor immediately purchase more creator tools. Our biggest untapped opportunity is systematically validating topics, improving our 3D execution and learning from real audience behavior after each release.
+
+The research tools and competitor evidence support that direction. They do not yet establish which exact topic will become our first breakout success.
